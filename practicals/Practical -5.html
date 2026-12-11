@@ -18,12 +18,12 @@
         <label for="password">Password:</label>
         <input type="password" id="password" placeholder="Enter Password">
         <br><br>
-        <label for="gender">Gender:</label>
-        <input type="checkbox" id="male">
+        <span>Gender:</span>
+        <input type="radio" id="male" name="gender" value="male">
         <label for="male">Male</label>
-        <input type="checkbox" id="female">
+        <input type="radio" id="female" name="gender" value="female">
         <label for="female">Female</label>
-        <input type="checkbox" id="other">
+        <input type="radio" id="other" name="gender" value="other">
         <label for="other">Other</label>
         <br><br>
         <label for="number">Contact Number:</label>
@@ -31,17 +31,17 @@
         <br><br>
         <label for="Course">Course:</label>
         <select name="Course" id="Course">
-            <option value="">Btech</option>
-            <option value="">BCA</option>
-            <option value="">Bcom</option>
-            <option value="">BSC</option>
+            <option value="btech">Btech</option>
+            <option value="bca">BCA</option>
+            <option value="bcom">Bcom</option>
+            <option value="bsc">BSC</option>
         </select>
         <br><br>
         <label for="Adress">Adress:</label><br>
         <textarea name="Adress" id="Adress" placeholder="Enter Your Adress"></textarea>
         <br><br>
-        <button>Register</button>
-        <button>Clear</button>
+        <button type="submit">Register</button>
+        <button type="reset">Clear</button>
     </form>
     <hr>
     <p align="center">&copy;2025 Student Registration Portal</p>
