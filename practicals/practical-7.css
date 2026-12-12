@@ -1,0 +1,85 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Georgia, "Times New Roman", serif;
+    padding: 16px;
+    background-color: #ffffff;
+}
+
+.container {
+    border: 1px solid #333333;
+    padding: 10px;
+}
+
+/* Block element: full-width header */
+header {
+    display: block;
+    width: 100%;
+    background-color: #d9d9d9;
+    text-align: center;
+    padding: 14px 10px;
+    margin-bottom: 12px;
+    font-size: 16px;
+    color: #222222;
+}
+
+/* Inline element inside header */
+header span {
+    display: inline;
+    color: #d32f2f;
+}
+
+nav ul {
+    list-style: none;
+}
+
+/* Inline-block menu items */
+.inline-block-menu {
+    margin-bottom: 10px;
+}
+
+.inline-block-menu ul li {
+    display: inline-block;
+    margin-right: 8px;
+}
+
+.inline-block-menu ul li a {
+    display: inline-block;
+    background-color: #a6d4eb;
+    color: #1a4b8c;
+    text-decoration: none;
+    padding: 6px 10px;
+    font-size: 14px;
+}
+
+.inline-block-menu ul li a:hover {
+    background-color: #8cc4e2;
+}
+
+/* Float menu items */
+.float-menu ul li {
+    float: left;
+    margin-right: 8px;
+}
+
+.float-menu ul li a {
+    display: block;
+    background-color: #9ae69a;
+    color: #1e6b1e;
+    text-decoration: none;
+    padding: 6px 10px;
+    font-size: 14px;
+}
+
+.float-menu ul li a:hover {
+    background-color: #7cd67c;
+}
+
+/* Clear floated elements to prevent layout overlap */
+.clear {
+    clear: both;
+}
