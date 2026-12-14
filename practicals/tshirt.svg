@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 190" width="320" height="190">
+  <rect width="320" height="190" fill="#f2f2f2"/>
+  <defs>
+    <linearGradient id="shirtGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f8040"/>
+      <stop offset="55%" stop-color="#0b6b34"/>
+      <stop offset="100%" stop-color="#085629"/>
+    </linearGradient>
+    <linearGradient id="collarInside" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#053a1b"/>
+      <stop offset="100%" stop-color="#085227"/>
+    </linearGradient>
+  </defs>
+  <!-- T-shirt main body & sleeves -->
+  <path d="M 122 10
+           Q 160 28 198 10
+           L 234 22
+           L 262 72
+           L 228 88
+           L 216 66
+           L 218 186
+           L 102 186
+           L 104 66
+           L 92 88
+           L 58 72
+           L 86 22 Z"
+        fill="url(#shirtGrad)"/>
+  <!-- Subtle sleeve seam shadows -->
+  <path d="M 104 66 L 108 32" stroke="#074d24" stroke-width="1.2" opacity="0.45" fill="none"/>
+  <path d="M 216 66 L 212 32" stroke="#074d24" stroke-width="1.2" opacity="0.45" fill="none"/>
+  <!-- Collar inside -->
+  <path d="M 126 11 Q 160 36 194 11 Q 160 18 126 11 Z" fill="url(#collarInside)"/>
+  <!-- Crew neck rib trim -->
+  <path d="M 120 10 Q 160 38 200 10 L 195 14 Q 160 44 125 14 Z" fill="#095e2d"/>
+</svg>

@@ -3,18 +3,25 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>ShopEasy - Product Page</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>ShopEasy</h1>
-    <div class="box">
-        <img src="images.png" alt=" tshirt image" >
-        <p>Classic Cotton T-Shirt</p>
-        <p>Soft, breathable cotton, Regular fit. Available in multiple colors</p>
-        <p>&#8377;799 <s>&#8377;1,199</s></p>
-        <button id="button">Add to cart</button>
+    <div class="container">
+        <header class="header">
+            <h1>ShopEasy</h1>
+        </header>
 
+        <div class="product-card">
+            <img src="tshirt.svg" alt="Classic Cotton T-Shirt">
+            <h2 class="product-title">Classic Cotton T-Shirt</h2>
+            <p class="product-desc">Soft, breathable cotton. Regular fit. Available in multiple colors.</p>
+            <p class="price-row">
+                <span class="price">&#8377;799</span>
+                <span class="old-price">&#8377;1,199</span>
+            </p>
+            <button type="button" class="btn">Add to Cart</button>
+        </div>
     </div>
 </body>
 </html>
